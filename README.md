@@ -69,12 +69,6 @@ Victim and rescue details contain personal data, so they are shown only after ad
 **Server mode (hosting).** `Dockerfile` builds the program and starts it as
 `./app --server`. Settings come from environment variables:
 
-| Variable | Meaning |
-|---|---|
-| `ADMIN_PASSWORD` | required, at least 8 characters |
-| `PORT` | port to listen on (default 8080; hosting services usually set it) |
-| `DATA_DIR` | optional folder for the `.txt` files |
-
 Notes:
 
 - There is **no built-in HTTPS**. Use a tunnel or hosting service that provides HTTPS, and never
